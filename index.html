@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站 - 朋克风作品集</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">PUNK<span style="color: var(--secondary-color)">FOLIO</span></a>
+                <ul class="nav-links">
+                    <li><a href="#about">关于我</a></li>
+                    <li><a href="#games">我的游戏</a></li>
+                    <li><a href="#models">3D建模</a></li>
+                    <li><a href="#videos">视频展示</a></li>
+                    <li><a href="#contact">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero" id="about">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="images/profile.jpg" alt="我的头像" class="profile-img">
+                </div>
+                <div class="hero-text">
+                    <h1>你好，我是<span style="color: var(--primary-color)">胡伊沁</span></h1>
+                    <p>我是一名充满激情的游戏开发者和3D建模师，热爱创造独特的数字体验。我擅长将创意转化为引人入胜的游戏世界和精美绝伦的3D模型。</p>
+                    <p class="tagline">"创意无边界，代码有力量"</p>
+                    <a href="#games" class="btn">查看我的作品</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 游戏展示区域 -->
+    <section class="games-section" id="games">
+        <div class="container">
+            <h2 class="section-title">我的游戏作品</h2>
+            <div class="games-container">
+                <!-- 游戏卡片1 -->
+                <div class="game-card">
+                    <img src="images/game1.jpg" alt="跳一跳" class="game-img">
+                    <div class="game-info">
+                        <h3>1.跳一跳</h3>
+                        <p>一款休闲益智类小游戏，玩家需要控制角色跳跃到不同的平台上，挑战高分记录。</p>
+                        <a href="GAME/deepseek_html_20250804_9a8687.html" class="btn">了解更多</a>
+                    </div>
+                </div>
+
+                <!-- 游戏卡片2 -->
+                <div class="game-card">
+                    <img src="images/game2.jpg" alt="贪吃蛇大作战" class="game-img">
+                    <div class="game-info">
+                        <h3>2.贪吃蛇大作战</h3>
+                        <p>经典贪吃蛇游戏的现代版，玩家控制蛇吃食物成长，同时避免撞到障碍物和自己。</p>
+                        <a href="GAME/deepseek_html_20250804_3fee28.html" class="btn">了解更多</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D建模图片展示区域 -->
+    <section class="models-section" id="models">
+        <div class="container">
+            <h2 class="section-title">3D建模展示</h2>
+            <div class="models-container">
+                <!-- 3D模型图片 -->
+                <div class="model-card">
+                    <img src="GAME/bad793e97f5e0d9e7975f0460d461629.jpg" alt="黑金古刀3D建模实物图" class="model-img">
+                    <div class="model-info">
+                        <h3>黑金古刀</h3>
+                        <p>高精度3D打印模型，细节丰富，完美还原古刀神韵。</p>
+                    </div>
+                </div>
+                <!-- 新添加的3D模型图片1 -->
+                <div class="model-card">
+                    <img src="GAME/02e56ac9133ab92db5e8b6c880b681c9.jpg" alt="姓名牌3D建模俯视图" class="model-img">
+                    <div class="model-info">
+                        <h3>姓名牌俯视图</h3>
+                        <p>3D建模姓名牌的俯视图展示，清晰呈现文字和整体形状。</p>
+                    </div>
+                </div>
+                <!-- 新添加的3D模型图片2 -->
+                <div class="model-card">
+                    <img src="GAME/94c7eb7e48253ad22b00153bf49c2660.jpg" alt="姓名牌3D建模后视图" class="model-img">
+                    <div class="model-info">
+                        <h3>姓名牌后视图</h3>
+                        <p>3D建模姓名牌的后视图展示，呈现背面细节和结构。</p>
+                    </div>
+                </div>
+                <!-- 新添加的3D模型图片3 -->
+                <div class="model-card">
+                    <img src="GAME/b17e795bb20c0139122d941cfa41f217.jpg" alt="姓名牌3D建模左视图" class="model-img">
+                    <div class="model-info">
+                        <h3>姓名牌左视图</h3>
+                        <p>3D建模姓名牌的左视图展示，呈现侧面轮廓和厚度。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新添加的视频展示区域 -->
+    <section class="videos-section" id="videos">
+        <div class="container">
+            <h2 class="section-title">视频展示</h2>
+            <div class="videos-container">
+                <!-- 视频卡片 -->
+                <div class="video-card">
+                    <video controls class="video-player">
+                        <source src="GAME/53745054dc77666e116c8b517d8b8cdc.mp4" type="video/mp4">
+                        您的浏览器不支持HTML5视频。
+                    </video>
+                    <div class="video-info">
+                        <h3>3D建模过程展示</h3>
+                        <p>详细记录了3D建模的整个创作过程，从概念设计到最终渲染。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式区域 -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>联系方式</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>电话号码: 13721025053</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-weixin"></i>
+                        <span>微信号: hyq20100109</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-qq"></i>
+                        <span>QQ号: 2512312568</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 我的个人网站. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>设计风格: 朋克风 | 由 HTML, CSS 和 JavaScript 强力驱动</p>
+            </div>
+        </div>
+    </footer>
+
+    <audio autoplay loop>
+  <source src="GAME/Marks Sheep - 【FREE】2040 (Trap 赛博朋克风格).mp3" type="audio/mpeg">
+  您的浏览器不支持音频元素。
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
